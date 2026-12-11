@@ -32,6 +32,7 @@ Hands-on Cisco Packet Tracer projects developed while preparing for the CompTIA 
 | [LAB-002 — VLAN Segmentation & Inter-VLAN Routing](https://github.com/Tmalone1250/network_plus/tree/main/labs/LAB-002-VLAN-Segmentation) | 802.1Q trunking, VLAN segmentation, SVIs | Completed |
 | [LAB-003 — OSPF Fundamentals & Dynamic Routing](https://github.com/Tmalone1250/network_plus/tree/main/labs/LAB-003-OSPF-Fundamentals) | Dynamic routing, neighbor adjacency, passive interfaces | Completed |
 | [LAB-004 — Extended ACLs & Network Access Control](https://github.com/Tmalone1250/network_plus/tree/main/labs/LAB-004-Extended-ACLs) | Extended ACLs, protocol filtering, security validation | Completed |
+| [LAB-005 — Wireless Networking & Security](https://github.com/Tmalone1250/network_plus/tree/main/labs/LAB-005-Wireless-Networking) | WPA2/AES, DHCP, wireless segmentation, extended ACLs | Completed; limitations documented |
 
 Each lab emphasizes network architecture, implementation, verification, troubleshooting and documented technical limitations.
 
