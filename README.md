@@ -91,7 +91,7 @@ Research is focused on authorized laboratory environments, reproducible experime
 ## Professional Development
 
 - CompTIA Network+ (N10-009) — In Progress
-- Alta Labs Networking Training — In Progress
+- Alta Labs Altitude 1000 — Completed
 - Full-Stack Developer Certification
 - AI Developer Certification
 
