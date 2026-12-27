@@ -55,9 +55,9 @@ A fictional enterprise campus migrated from Cisco Packet Tracer to GNS3 for repr
 | [v0.2.0 — MainHQ baseline](https://github.com/Tmalone1250/ai-defense-research/commit/4dc774d860e2d8d262682f50ea73faacce9f6c38) | Five departmental networks; 29/29 endpoint connectivity tests; post-restart recovery |
 | [v0.3.0 — Campus-wide expansion](https://github.com/Tmalone1250/ai-defense-research/commit/7998a834b16c1f6c6b826894e3ed70795a305b35) | Eleven departmental subnets; 125/125 connectivity tests (625/625 ICMP replies) before and after five-router restart |
 | [v0.4.0 — Campus services](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/labs/LAB-GNS3-001.md) | Centralized DHCP/DNS, three DHCP relays and intranet; 11/11 temporary DHCP tests; 13 DHCP assignments persisted through server restart |
-| [v0.5.0 — Identity infrastructure](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/ROADMAP.md) | Planned: LDAP, authenticated Linux endpoints and time-bounded user/device/IP correlation |
+| [v0.5.0 — Identity infrastructure](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/research/v0.5.0-field-note.md) | Verified LDAPS, three routed Linux PAM identities, 19 persistent directory records and deterministic read-only evidence replay |
 
-**Current infrastructure:** 34 nodes, 42 links, five FRRouting routers, six FULL OSPF adjacencies, eleven departmental subnets and thirteen VPCS clients in the final topology. The connectivity matrix covers the original eleven clients; the two additional clients have lease records but are not included in that matrix.
+**Current infrastructure:** 36 nodes, 44 links, five FRRouting routers, six FULL OSPF adjacencies, eleven departmental subnets and thirteen VPCS clients in the final topology. The original eleven-client matrix passed 125/125 checks (625/625 ICMP replies); two additional DHCP clients reached the intranet separately. The 32-event release capture replayed byte-for-byte, with three confirmed PAM sessions and three supported LDAP-to-PAM matches.
 
 ### Research Initiatives
 
@@ -69,7 +69,7 @@ A fictional enterprise campus migrated from Cisco Packet Tracer to GNS3 for repr
 | [R-004 — Cyber Threat Intelligence Agents](https://trevormalone.dev/research/cyber-threat-intelligence-agents) | Public advisory enrichment and defensive context |
 | [R-005 — Agentic Network Defense Framework](https://trevormalone.dev/research/agentic-network-defense-framework) | Coordinated defensive agents, deterministic policy validation and human authorization |
 
-The campus is a functional infrastructure baseline, not a completed security or autonomous AI defense system. Research initiatives remain planned; preliminary orchestration and triage smoke tests and infrastructure validation have been documented. Full isolation and resilience acceptance, identity services, interdepartmental security policy enforcement, centralized telemetry and live agent integration remain open.
+The campus is a functional infrastructure baseline, not a completed security or autonomous AI defense system. Research initiatives remain planned; preliminary orchestration and triage smoke tests and infrastructure validation have been documented. Full isolation and resilience acceptance, interdepartmental security policy enforcement, centralized telemetry and live agent integration remain open. Live DHCP authentication joins, address reuse and conflicting associations were evaluated only with sanitized fixtures; complete GNS3 project restoration remains unvalidated.
 
 All research is restricted to owned or explicitly authorized laboratory environments, reproducible experiments and evidence-based evaluation.
 
