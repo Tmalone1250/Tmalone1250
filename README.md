@@ -109,6 +109,7 @@ All research is restricted to owned or explicitly authorized laboratory environm
 
 ## Professional Development
 
+- CompTIA A+ — In Progress
 - CompTIA Network+ (N10-009) — In Progress
 - Alta Labs Altitude 1000 — Completed
 - Full-Stack Developer Certification
