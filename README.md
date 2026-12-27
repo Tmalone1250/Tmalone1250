@@ -41,18 +41,37 @@ Each lab emphasizes network architecture, implementation, verification, troubles
 
 ## Defensive AI Research
 
-My developing research interests include the intersection of artificial intelligence, network operations and defensive cybersecurity.
+Independent research into resource-efficient, evidence-grounded and policy-bounded AI agents for network operations and defensive cybersecurity. My work combines network engineering, Linux, containerized infrastructure and human-supervised AI orchestration.
 
-Areas of interest:
+[Research Repository — ai-defense-research](https://github.com/Tmalone1250/ai-defense-research) | [Portfolio Research](https://trevormalone.dev/research)
 
-- AI-assisted network monitoring.
-- Network telemetry analysis and anomaly detection.
-- Security alert correlation and incident triage.
-- Agentic security architectures.
-- AI agent security and adversarial resilience.
-- Human-supervised security automation.
+### Alchemy Guild Campus — GNS3 Research Testbed
 
-Research is focused on authorized laboratory environments, reproducible experiments and evidence-based evaluation.
+A fictional enterprise campus migrated from Cisco Packet Tracer to GNS3 for reproducible networking and defensive AI experiments. The original Packet Tracer certification labs remain in the separate [network_plus repository](https://github.com/Tmalone1250/network_plus).
+
+| Research checkpoint | Verified or documented progress |
+| --- | --- |
+| [Orchestration baseline — LAB-DAI-000](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/labs/LAB-DAI-000.md) | Raspberry Pi-hosted n8n, cloud inference and preliminary synthetic SOC triage; formal model evaluation pending |
+| [v0.2.0 — MainHQ baseline](https://github.com/Tmalone1250/ai-defense-research/commit/4dc774d860e2d8d262682f50ea73faacce9f6c38) | Five departmental networks; 29/29 endpoint connectivity tests; post-restart recovery |
+| [v0.3.0 — Campus-wide expansion](https://github.com/Tmalone1250/ai-defense-research/commit/7998a834b16c1f6c6b826894e3ed70795a305b35) | Eleven departmental subnets; 125/125 connectivity tests (625/625 ICMP replies) before and after five-router restart |
+| [v0.4.0 — Campus services](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/labs/LAB-GNS3-001.md) | Centralized DHCP/DNS, three DHCP relays and intranet; 11/11 temporary DHCP tests; 13 DHCP assignments persisted through server restart |
+| [v0.5.0 — Identity infrastructure](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/ROADMAP.md) | Planned: LDAP, authenticated Linux endpoints and time-bounded user/device/IP correlation |
+
+**Current infrastructure:** 34 nodes, 42 links, five FRRouting routers, six FULL OSPF adjacencies, eleven departmental subnets and thirteen VPCS clients in the final topology. The connectivity matrix covers the original eleven clients; the two additional clients have lease records but are not included in that matrix.
+
+### Research Initiatives
+
+| Initiative | Research focus |
+| --- | --- |
+| [R-001 — Network Intelligence Agent](https://trevormalone.dev/research/network-intelligence-agent) | Read-only topology, routing, telemetry and identity correlation; initial research priority |
+| [R-002 — AI Network Anomaly Detection](https://trevormalone.dev/research/ai-network-anomaly-detection) | Network baselines, recovery fixtures and anomaly evaluation |
+| [R-003 — AI-Assisted Security Operations](https://trevormalone.dev/research/ai-assisted-security-operations) | Evidence-grounded SOC triage and analyst assistance |
+| [R-004 — Cyber Threat Intelligence Agents](https://trevormalone.dev/research/cyber-threat-intelligence-agents) | Public advisory enrichment and defensive context |
+| [R-005 — Agentic Network Defense Framework](https://trevormalone.dev/research/agentic-network-defense-framework) | Coordinated defensive agents, deterministic policy validation and human authorization |
+
+The campus is a functional infrastructure baseline, not a completed security or autonomous AI defense system. Research initiatives remain planned; preliminary orchestration and triage smoke tests and infrastructure validation have been documented. Full isolation and resilience acceptance, identity services, interdepartmental security policy enforcement, centralized telemetry and live agent integration remain open.
+
+All research is restricted to owned or explicitly authorized laboratory environments, reproducible experiments and evidence-based evaluation.
 
 ## Technical Skills
 
