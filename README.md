@@ -57,7 +57,11 @@ A fictional enterprise campus migrated from Cisco Packet Tracer to GNS3 for repr
 | [v0.4.0 — Campus services](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/labs/LAB-GNS3-001.md) | Centralized DHCP/DNS, three DHCP relays and intranet; 11/11 temporary DHCP tests; 13 DHCP assignments persisted through server restart |
 | [v0.5.0 — Identity infrastructure](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/research/v0.5.0-field-note.md) | Verified LDAPS, three routed Linux PAM identities, 19 persistent directory records and deterministic read-only evidence replay |
 
-**Current infrastructure:** 36 nodes, 44 links, five FRRouting routers, six FULL OSPF adjacencies, eleven departmental subnets and thirteen VPCS clients in the final topology. The original eleven-client matrix passed 125/125 checks (625/625 ICMP replies); two additional DHCP clients reached the intranet separately. The 32-event release capture replayed byte-for-byte, with three confirmed PAM sessions and three supported LDAP-to-PAM matches.
+| [v0.6.0 — Security policy enforcement](https://github.com/Tmalone1250/ai-defense-research/pull/4) | Distributed stateful default-deny segmentation; 234 validation checks including 131 intentional denials |
+| [v0.7.0 — Centralized security telemetry](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/research/v0.7.0-field-note.md) | TLS-protected telemetry API, SQLite retention, deduplication and bounded 60-second collection |
+| [v0.8.0 — Controlled detection scenarios](https://github.com/Tmalone1250/ai-defense-research/blob/main/docs/research/v0.8.0-field-note.md) | Seven live scenarios and one sanitized fixture; seven deterministic rules; 8 TP, 48 TN, zero FP/FN across 56 controlled evaluation units |
+
+**Current infrastructure:** 37 nodes, 45 links, five FRRouting routers and eleven departmental subnets. Identity infrastructure, distributed security enforcement, centralized telemetry and deterministic detection evaluation are implemented. The controlled evaluation achieved precision and recall of 1.0; this is not evidence of production generalization. Measured mean detection latency of 4.457 seconds uses explicitly triggered collection, not scheduled polling.
 
 ### Research Initiatives
 
@@ -69,7 +73,7 @@ A fictional enterprise campus migrated from Cisco Packet Tracer to GNS3 for repr
 | [R-004 — Cyber Threat Intelligence Agents](https://trevormalone.dev/research/cyber-threat-intelligence-agents) | Public advisory enrichment and defensive context |
 | [R-005 — Agentic Network Defense Framework](https://trevormalone.dev/research/agentic-network-defense-framework) | Coordinated defensive agents, deterministic policy validation and human authorization |
 
-The campus is a functional infrastructure baseline, not a completed security or autonomous AI defense system. Research initiatives remain planned; preliminary orchestration and triage smoke tests and infrastructure validation have been documented. Full isolation and resilience acceptance, interdepartmental security policy enforcement, centralized telemetry and live agent integration remain open. Live DHCP authentication joins, address reuse and conflicting associations were evaluated only with sanitized fixtures; complete GNS3 project restoration remains unvalidated.
+The campus is a controlled network security research testbed, not a completed autonomous AI defense system. The next milestone is read-only n8n investigation orchestration and mock-first model integration. Live AI performance remains unverified. Same-subnet enforcement coverage is limited, full-campus rollback remains unvalidated, and controlled detection results do not establish performance on unseen or noisy production traffic.
 
 All research is restricted to owned or explicitly authorized laboratory environments, reproducible experiments and evidence-based evaluation.
 
